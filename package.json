@@ -1,0 +1,17 @@
+{
+  "name": "protoc-gen-ts-esm-workspace",
+  "private": true,
+  "packageManager": "pnpm@10.9.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "test": "turbo run test",
+    "pack:plugin": "pnpm --dir packages/protoc-gen-ts-esm pack"
+  },
+  "devDependencies": {
+    "turbo": "2.11.13"
+  }
+}

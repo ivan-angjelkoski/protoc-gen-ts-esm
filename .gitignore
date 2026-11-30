@@ -1,0 +1,5 @@
+node_modules/
+.turbo/
+apps/docs/.vitepress/cache/
+apps/docs/.vitepress/dist/
+*.tgz
