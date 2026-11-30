@@ -3,6 +3,8 @@
 A `protoc` plugin that extends protobuf-ts with tree-shakeable message codecs,
 Node ESM import specifiers, and optional single-method unary RPC adapters.
 
+[Read the docs](https://ivan-angjelkoski.github.io/protoc-gen-ts-esm/)
+
 | Workspace | Purpose |
 | --- | --- |
 | [`packages/protoc-gen-ts-esm`](./packages/protoc-gen-ts-esm) | npm package for the `protoc-gen-ts-esm` executable |
