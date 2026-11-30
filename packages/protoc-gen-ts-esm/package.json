@@ -3,6 +3,11 @@
   "version": "0.1.0",
   "description": "Generate tree-shakeable TypeScript protobuf bindings for Node ESM with protoc",
   "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivan-angjelkoski/protoc-gen-ts-esm.git",
+    "directory": "packages/protoc-gen-ts-esm"
+  },
   "keywords": ["protobuf", "protoc", "protoc-plugin", "typescript", "esm", "grpc", "tree-shaking"],
   "engines": {
     "node": ">=20"

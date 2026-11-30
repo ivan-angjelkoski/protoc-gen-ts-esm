@@ -28,3 +28,15 @@ See the [getting-started guide](./apps/docs/guide/getting-started.md) for a
 working example and the [plugin options](./apps/docs/guide/options.md) for
 single-method RPC generation. To try the package locally, substitute the
 tarball path for `protoc-gen-ts-esm` in the install command.
+
+## Releases
+
+1. Run `pnpm changeset` for each user-facing plugin change and commit the
+   resulting file.
+2. On `main`, run `pnpm version-packages` to update the package version and
+   changelog. Review and commit those changes.
+3. Run `pnpm test` and `pnpm build`, then run `pnpm release` while signed in to
+   npm. Push `main` and the release tag that Changesets creates.
+
+The docs app and workspace root are private. Changesets publishes the plugin
+as `protoc-gen-ts-esm` on npm.

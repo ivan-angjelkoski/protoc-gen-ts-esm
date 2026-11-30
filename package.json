@@ -9,9 +9,13 @@
     "build": "turbo run build",
     "dev": "turbo run dev",
     "test": "turbo run test",
-    "pack:plugin": "pnpm --dir packages/protoc-gen-ts-esm pack"
+    "pack:plugin": "pnpm --dir packages/protoc-gen-ts-esm pack",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "changeset publish"
   },
   "devDependencies": {
+    "@changesets/cli": "2.31.1",
     "turbo": "2.11.13"
   }
 }
