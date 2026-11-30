@@ -29,3 +29,7 @@ For a single unary RPC, run a second generation pass with
 package with extensionless subpath exports.
 
 Other generator options are passed to the underlying protobuf-ts 2.11.1 emitter.
+
+See the [getting-started guide](https://github.com/ivan-angjelkoski/protoc-gen-ts-esm/blob/main/apps/docs/guide/getting-started.md)
+for a complete example, and [plugin options](https://github.com/ivan-angjelkoski/protoc-gen-ts-esm/blob/main/apps/docs/guide/options.md)
+for unary RPC and external codec configuration.

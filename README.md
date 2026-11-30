@@ -31,12 +31,14 @@ tarball path for `protoc-gen-ts-esm` in the install command.
 
 ## Releases
 
-1. Run `pnpm changeset` for each user-facing plugin change and commit the
-   resulting file.
-2. On `main`, run `pnpm version-packages` to update the package version and
-   changelog. Review and commit those changes.
-3. Run `pnpm test` and `pnpm build`, then run `pnpm release` while signed in to
-   npm. Push `main` and the release tag that Changesets creates.
+1. Run `pnpm changeset` for each user-facing plugin change and include the
+   resulting file in the pull request.
+2. After the change reaches `main`, the Release workflow creates or updates
+   the **Release npm packages** pull request with the version and changelog.
+3. Merge that release pull request. The workflow runs tests, builds the docs,
+   and publishes the new version using npm trusted publishing.
 
 The docs app and workspace root are private. Changesets publishes the plugin
-as `protoc-gen-ts-esm` on npm.
+as `protoc-gen-ts-esm` on npm. The trusted publisher is bound to
+[`.github/workflows/release.yml`](./.github/workflows/release.yml) and uses
+GitHub OIDC for authentication.
